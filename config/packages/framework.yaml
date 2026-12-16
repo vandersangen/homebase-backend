@@ -1,2 +1,5 @@
 api_platform:
     path_segment_name_generator: App\Infrastructure\ApiPlatform\Core\SingularPathSegmentNameGenerator
+    serializer:
+        # The frontend reads "hydra:member"; API Platform 4+ drops the "hydra:" prefix unless this is on.
+        hydra_prefix: true
